@@ -1,0 +1,85 @@
+Here’s a **Business Requirement Document (BRD)** tailored for your dataset and Power BI dashboard project. I’ve structured it so you can directly use it as a foundation for implementation.
+
+---
+
+# ?? Business Requirement Document (BRD)  
+**Project:** Train Ticket Sales Dashboard – India  
+**Tool:** Power BI  
+**Dataset:** Train Ticket Sales (Jan–Mar 2023)
+
+---
+
+## 1. Objective
+The goal is to design a **two-page interactive Power BI dashboard** that provides insights into train ticket sales across India. The dashboard should highlight **key performance indicators (KPIs)**, visualize sales trends, and allow users to filter data dynamically using slicers and bookmarks.
+
+---
+
+## 2. Dashboard Structure
+
+### **Page 1: Sales Overview**
+Focus: High-level KPIs and overall ticket sales trends.
+
+#### KPIs (at least 6)
+- **Total Revenue** – Sum of Ticket_Price  
+- **Total Tickets Sold** – Count of Ticket_ID  
+- **Average Ticket Price** – Revenue ÷ Tickets Sold  
+- **Top Source Station** – Station with highest ticket sales  
+- **Top Destination Station** – Station with highest arrivals  
+- **Most Popular Coach Type** – AC, Sleeper, General  
+
+#### Charts (5–6 visualizations)
+- **Revenue Trend by Date** (Line chart)  
+- **Tickets Sold by Source Station** (Bar chart)  
+- **Revenue by Destination Station** (Column chart)  
+- **Coach Type Distribution** (Pie chart)  
+- **Payment Mode Share** (Donut chart)  
+- **Age Group vs Ticket Sales** (Histogram/Clustered bar)  
+
+#### Interactivity
+- **Slicers:** Date range, Source Station, Destination Station, Coach Type, Payment Mode  
+- **Bookmarks:** Toggle between Revenue-focused and Ticket Volume-focused views  
+
+---
+
+### **Page 2: Passenger & Payment Insights**
+Focus: Passenger demographics and payment behavior.
+
+#### KPIs (at least 6)
+- **Revenue by Payment Mode**  
+- **Tickets Sold by Payment Mode**  
+- **Average Passenger Age**  
+- **Revenue by Age Group**  
+- **Top 5 High-Value Transactions**  
+- **Repeat Source-Destination Routes**  
+
+#### Charts (5–6 visualizations)
+- **Revenue by Payment Mode** (Stacked bar chart)  
+- **Passenger Age Distribution** (Histogram)  
+- **Revenue by Age Group** (Clustered column chart)  
+- **Top 10 Source-Destination Routes** (Bar chart)  
+- **Coach Type vs Payment Mode** (Matrix chart)  
+- **Revenue Heatmap by Station** (Heatmap/Map visualization)  
+
+#### Interactivity
+- **Slicers:** Age group, Payment Mode, Coach Type  
+- **Bookmarks:** Switch between Passenger Demographics and Payment Insights  
+
+---
+
+## 3. Functional Requirements
+- Dashboard must be **interactive** with slicers and bookmarks.  
+- KPIs should be **dynamic** and update based on slicer selections.  
+- Charts should allow **drill-down** (e.g., from station-level to route-level).  
+- Page navigation between **Sales Overview** and **Passenger Insights** should be seamless.  
+
+---
+
+## 4. Non-Functional Requirements
+- Dashboard should be optimized for **performance** (handle large datasets).  
+- Visuals should be **intuitive and user-friendly**.  
+- Consistent **color coding** (e.g., AC = Blue, Sleeper = Green, General = Orange).  
+- Ensure **data accuracy** and refresh capability.  
+
+---
+
+This BRD gives you a clear roadmap for building the Power BI dashboard. Would you like me to also design a **mock layout (wireframe)** of the two pages so you can visualize how the KPIs and charts will be arranged?
